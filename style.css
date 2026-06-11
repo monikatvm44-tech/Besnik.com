@@ -6,7 +6,7 @@
 }
 
 .container{
-    background-image: url("/assets1/group.jpg");
+    background-image: url("assets1/group.jpg");
     background-repeat: no-repeat;
     background-size:cover;
     background-position: center;
@@ -341,7 +341,7 @@ h1 img{
 
 }
 .demo1{
-    background-image:url("/assets1/Group 2.jpg") ;
+    background-image:url("assets1/Group 2.jpg") ;
     background-repeat: no-repeat;
     background-size:cover;
     background-position: center;
